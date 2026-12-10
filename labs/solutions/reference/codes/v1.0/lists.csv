@@ -1,0 +1,3 @@
+﻿list_id,title,kind,external_source,owner,steward,version,released
+regions,المناطق الإدارية,external,ISO 3166-2:SA,ISO (خارجي)، والنسخة المحلية لمكتب إدارة البيانات,المشرف الفني على البيانات,1.0,2027-01-01
+activities,أنشطة الموردين,internal,,مدير المشتريات,مشرفة بيانات الأعمال,1.0,2027-01-01
